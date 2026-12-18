@@ -1,0 +1,17 @@
+{
+  "name": "ops-redis-caching-queue-tuning",
+  "displayName": "Tối ưu Redis Caching, chính sách Eviction và hàng đợi BullMQ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-redis-caching-queue-tuning",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tối ưu Redis Caching, chính sách Eviction và hàng đợi BullMQ - Cấu hình Redis an toàn và tối ưu hiệu năng cho hai mục đích tách biệt: bộ nhớ đệm | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-redis-caching-queue-tuning cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-redis-caching-queue-tuning"
+  ]
+}
